@@ -1,0 +1,1 @@
+The project arose from a screen done at University of North Carolina by Anwar. This project aims to assess the accuracy of various software tools in predicting drug solubility. The raw data may be found [here](https://docs.google.com/spreadsheets/d/13-8fjc_8zwTa881tZctWbzecaV3oE4K5XdFrSr3rDpQ/edit?pli=1#gid=0)
