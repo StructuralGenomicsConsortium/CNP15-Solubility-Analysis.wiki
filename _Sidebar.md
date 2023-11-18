@@ -1,7 +1,7 @@
 ### Topics
 
-[[The Story So Far]]
-
 [[Background]]
+
+[[The Story So Far]]
 
 [[Origins of this Project]]
