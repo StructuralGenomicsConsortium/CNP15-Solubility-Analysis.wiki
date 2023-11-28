@@ -2,7 +2,8 @@ This project aims to understand whether we can accurately predict solubility of 
 
 We are also using an additional dataset from Tim Willson's (@tmw20653) group at UNC Chapel Hill containing some compounds made in a separate project on inhibitors of CSNK2 project run by Han Wee Ong.
 
-The data were originally put together by Anwar Hossain (@ahsgc) and Peter Brown (@toluene44) at UNC.
+The data were originally put together by Anwar Hossain (@ahsgc) and Peter Brown (@toluene44) at UNC. Two datasets of experimental solubility data were measured and collected by Analiza Inc., a US-based contract research organisation (CRO) specialising in high-throughput physicochemical property and in-vitro ADME testing. Automated miniatured gold standard shake flask method with chemiluminescent nitrogen detection(CLND) was employed to measure the kinetic solubility of the compounds from DMSO stocks in phosphate buffered saline (pH 7.4) with a final DMSO concentration of 2%.
+
 
 This data analysis project was started in Oct 2023 by MPharm project student Wee Qi Tan (@ucnvwqt), supervised by Xin Qiu (@qxsml) and Matthew Todd (@mattodd).
 
