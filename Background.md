@@ -12,3 +12,7 @@ Kinetic solubility refers to the rate at which the solute dissolves, typically i
 
 ## Thermodynamic Solubility
 In thermodynamic solubility, also known as equilibrium solubility, the dissolved compound is in equilibrium with the undissolved material in excess, and this usually happens at the end of the dissolution process. It can be influenced by factors such as temperature, pressure, and the energy changes associated with the dissolution process. 
+
+## Literature on Predicted vs Measured Solubility
+
+A very good recent blog post on this subject by Pat Walters is [here](https://practicalcheminformatics.blogspot.com/2023/06/getting-real-with-molecular-property.html?m=1).
