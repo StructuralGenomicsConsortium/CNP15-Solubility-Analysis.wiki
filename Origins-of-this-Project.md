@@ -1,5 +1,7 @@
 This project aims to understand whether we can accurately predict solubility of drug-like small molecules. The READDI-AViDD antiviral consortium is habitually measuring molecule solubility of candidate compounds. This provides a growing dataset that we can use to compare with software tools that predict solubility. Is there a correlation between the two? Can we stop measuring solubility and start using predictive tools?
 
+(We are also interested in whether we can predict aggregation behaviour of molecules, [but at the time of writing were awaiting the experimental data](https://github.com/StructuralGenomicsConsortium/CNP15-Solubility-Analysis/issues/3).)
+
 We are also using an additional dataset from Tim Willson's (@tmw20653) group at UNC Chapel Hill containing some compounds made in a separate project on inhibitors of CSNK2 project run by Han Wee Ong.
 
 The data were originally put together by Anwar Hossain (@ahsgc) and Peter Brown (@toluene44) at UNC. The master dataset originally consisted of 354 compounds whereas the additional dataset consisted of 138 compounds. Experimental solubility data on these compounds were measured and collected by Analiza Inc., a US-based contract research organisation (CRO) specialising in high-throughput physicochemical property and _in vitro_ ADME testing. An automated miniatured gold standard shake flask method with chemiluminescent nitrogen detection (CLND) was employed to measure the kinetic solubility of the compounds from DMSO stocks in phosphate buffered saline (pH 7.4) with a final DMSO concentration of 2%.
