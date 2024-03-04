@@ -19,4 +19,6 @@ In thermodynamic solubility, also known as equilibrium solubility, the dissolved
 
 ## Literature on Predicted vs Measured Solubility
 
-A very good recent blog post on this subject by Pat Walters is [here](https://practicalcheminformatics.blogspot.com/2023/06/getting-real-with-molecular-property.html?m=1). _This section of this wiki needs more on other related studies._
+A very good recent blog post on this subject by Pat Walters is [here](https://practicalcheminformatics.blogspot.com/2023/06/getting-real-with-molecular-property.html?m=1). 
+
+Some other related publications can be found [here](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-023-00752-6#:~:text=Solubility%20prediction%20remains%20a%20critical,used%20to%20fulfill%20this%20requirement.) and [here](https://www.nature.com/articles/s41467-020-19594-z).
