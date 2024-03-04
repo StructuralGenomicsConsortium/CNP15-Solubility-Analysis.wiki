@@ -23,7 +23,7 @@ A very good recent blog post on this subject by Pat Walters is [here](https://pr
 
 Some other related publications can be found [here](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-023-00752-6#:~:text=Solubility%20prediction%20remains%20a%20critical,used%20to%20fulfill%20this%20requirement.) and [here](https://www.nature.com/articles/s41467-020-19594-z).
 
-There were solubility challenges issued to the research community in [2008](https://pubs.acs.org/doi/10.1021/ci800058v) and [2019](https://pubs.acs.org/doi/10.1021/acs.jcim.9b00345), which revealed that accurate prediction of solubility is still a major scientific challenge.
+There were solubility prediction challenges issued to the research community in [2008](https://pubs.acs.org/doi/10.1021/ci800058v) and [2019](https://pubs.acs.org/doi/10.1021/acs.jcim.9b00345), which revealed that accurate prediction of solubility is still a major scientific challenge.
 
 Also, it is important to bear in mind that the experimental solubility data may not be very accurate, a recent study can be found [here](https://pubs.acs.org/doi/10.1021/mp500103r) 
 
