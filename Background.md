@@ -12,12 +12,6 @@ There were solubility prediction challenges issued to the research community in 
 
 Also, it is important to bear in mind that the experimental solubility data may not be very accurate, a recent study can be found [here](https://pubs.acs.org/doi/10.1021/mp500103r) 
 
-## What to find out
-
-Most of the above studies are based on the LogS of the drug like molecules, but I believe, many medicinal chemist may simply use the value of cLogP to triage molecules at the very early stage of drug discovery. 
-
-Therefore, my question is how accurate it is to use cLogP to predict the solubility of drug like molecules and is there a best cutoff value to use to triage molecules with the highest accuracy?
-
 ## Background
 Drug-like molecules can be defined as molecules or compounds exhibiting specific characteristics and properties which are crucial to the development of potential pharmaceutical drugs. These properties determine the pharmacokinetics of the drug, where favorable absorption, distribution, metabolism, and elimination (ADME) properties are required. Among these properties, aqueous solubility and hydrophobicity have a profound impact on the drug-like properties of a molecule as they determine a drug's bioavailability or its ability to dissolve in physiological fluids and achieve its desired concentration in the systemic circulation for pharmacological response. The solubility of a drug-like molecule depends on its lipophilicity and the number of hydrogen bonds that can be formed with the solvent. The golden rule of solubility states that like dissolves like, i.e. polar materials will dissolve in polar solvents while non-polar materials tend to dissolve in non-polar solvents. Hydrophilic drugs dissolve readily in water and hence they are more soluble in physiological fluids whereas hydrophobic drugs repel water and tend to form aggregation.
 
