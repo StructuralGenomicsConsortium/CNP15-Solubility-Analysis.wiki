@@ -1,1 +1,3 @@
 The raw data for the master dataset may be found [here](https://docs.google.com/spreadsheets/d/1Rk95TxfA-ei3lvsprS-moFI_4UtlaMfOXqzjRSPMjpk/edit#gid=0). The raw data for the second dataset may be found [here](https://docs.google.com/spreadsheets/d/1Gp1VEvxSSArujaj3cgzmx0-Ku7ivrTLIljSKGJDgjt4/edit?usp=sharing).
+
+Wee Qi's (@ucnvwqt) 2024 UCL MPharm (Y3 undergrad) thesis can be found [here](https://github.com/StructuralGenomicsConsortium/CNP15-Solubility-Analysis/blob/main/Reports%20Papers%20Theses/2024%20Wee%20Qi%20MPharm%20UCL/Wee%20Qi%20Solubility%20thesis.pdf).
