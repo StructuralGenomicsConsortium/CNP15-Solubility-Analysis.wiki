@@ -22,9 +22,24 @@ Over the past few decades there has been an increased focus on trying to identif
 
 In [2008, A. Llinàs et al.](https://doi.org/10.1021/ci800058v) presented the first challenge, called Solubility Challenge 1 (SC1). SC1 asked the participants to predict the solubility of 32 molecules using 100 compounds that had been evaluated using the potentiometric technique CheqSol and the Potentiometric Cycling for Polymorph Creation [PC]<sup>2</sup> method. 
 
-A decade later, in [2019, A. Llinàs and A. Avdeef](https://doi.org/10.1021/acs.jcim.9b00345) revisited the SC1 challenge and concluded that while the challenge had been widely recognized and sparked discussions, none of the participants were able to build a model that worked on all molecules (despite employing a whole spectrum of methods and approaches to do so). They also noted that the predictive quality of the model presented is not necessarily limited by the quality of the data, but rather the limitations of the available models. In fact, the commonly held belief that interlaboratory reproducibility is poor has been contradicted, as outlined by [D. Palmer and J. Mitchell in 2014](https://doi.org/10.1021/mp500103r). A. Llinàs and A. Avdeef. also announced the new Solubility Challenge 2 (SC2) with two datasets provided for prediction - one with 100 molecules of high-consensus, and one set of 32 molecules with low-consensus. The community was invited to use *the participants own training sets* and methods to build a model and predict the solubility of the compounds provided by the authors.  
+A decade later, in [2019, A. Llinàs and A. Avdeef](https://doi.org/10.1021/acs.jcim.9b00345) revisited the SC1 challenge and concluded that while the challenge had been widely recognized and sparked discussions, none of the participants were able to build a model that worked on all molecules (despite employing a whole spectrum of methods and approaches to do so). They also noted that the predictive quality of the model presented is not necessarily limited by the quality of the data, but rather the limitations of the available models. In fact, the commonly held belief that interlaboratory reproducibility is poor has been contradicted, as outlined by [D. Palmer and J. Mitchell in 2014](https://doi.org/10.1021/mp500103r). A. Llinàs and A. Avdeef. also announced the new Solubility Challenge 2 (SC2) with two datasets provided for prediction - one with 100 molecules of high-consensus, and one set of 32 molecules with low-consensus. The community was invited to use *the participants own training sets* and methods to build a model and predict the solubility of the compounds provided by the authors. Despite this new approach in SC2, and the advancements made in machine learning, none of [the models developed performed better than the once that were used in the original SC1 challenge](https://doi.org/10.1021/acs.jcim.0c00701).   
 
-With several new high-quality datasets now available from various sources, and the rise of machine learning, more accurate models are hopefully around the corner. 
+In 2024, a new solubility challenge was [presented by Wang et al.](https://doi.org/10.1016/j.slasd.2024.100155): the 1<sup>st</sup> EU-OPENSCREEN/SLAS mining competition.
+
+
+
+
+
+Some of the ML models have been published in recent years (not an exhaustive list):  
+* [Sodaei et al., Scientific Reports 2025](https://doi.org/10.1038/s41598-025-11392-1);  
+* [Ulrich et al., JChemInf 2025](https://doi.org/10.1186/s13321-025-01000-9)
+* [Conn et al., JCIM 2023](https://doi.org/10.1021/acs.jcim.2c01189);  
+* [Tayyebi et al., JChemInf 2023](https://doi.org/10.1186/s13321-023-00752-6);  
+* [Lee et al., ACS Omega 2022](https://doi.org/10.1021/acsomega.2c00697)
+* [Boobier et al., NatComm 2020](https://doi.org/10.1038/s41467-020-19594-z).   
+
+
+
 
 
 
