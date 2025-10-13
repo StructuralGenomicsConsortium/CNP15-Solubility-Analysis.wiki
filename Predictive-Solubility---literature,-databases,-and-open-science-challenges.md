@@ -1,6 +1,4 @@
 
-***
-
 ## Literature on Predicted vs Measured Solubility
 
 There are several papers in the literature outlining the challenges and issues with predictive solubility models. A [2024 paper by P Llompart et al. in Scientific Reports](https://doi.org/10.1038/s41597-024-03105-6) titled "**Will we ever be able to accurately predict solubility**" discusses this field and links to various challenges and datasets or databases that try to solve the problem of solubility prediction. There is also the [2023 review from C. Bergström and P Larsson](https://doi.org/10.1016/j.ijpharm.2018.01.044) nicely outlines approaches to computational prediction of solubility in water-based systems. In a 2023 blog post, [Pat Walters](https://practicalcheminformatics.blogspot.com/2023/06/getting-real-with-molecular-property.html?m=1) discusses the need for having appropriate data to train machine learning algorithms, and highlight that careful consideration needs to be placed on the development of the training dataset.  
@@ -37,8 +35,11 @@ In 2022, a new solubility challenge was [presented by Wang et al.](https://doi.o
 
 
 
-## Datasets in the public domain
+## Datasets in the public domain  
 
-**BigSolDB 2.0**: Contains 103,944 compounds, extracted from 1595 peer-reviewed papers. [Link to 2025 paper presenting it](https://doi.org/10.1038/s41597-025-05559-8).
+* **BigSolDB 2.0**: Contains 103,944 compounds, extracted from 1595 peer-reviewed papers. [Link to 2025 paper presenting it](https://doi.org/10.1038/s41597-025-05559-8).  
 
+* **Wiki-pS<sub>0</sub> database**: contains 6355 log S<sub>0</sub> (log molar) entries, based on measured aqueous solubility values of 3014 different compounds collected from 1325 cited references ([as of April 2019](https://doi.org/10.5599/admet.766)).  
+
+* **OpenADMET**: [OpenADMET Consortium](https://openadmet.org/about/mission/) is a recent initiative that aims to support the development of the next generation ADMET modeling for therapeutic development of small molecules. 
 
