@@ -6,6 +6,7 @@ There are several papers in the literature outlining the challenges and issues w
 
 Over the past few years, machine learning has been applied in many research endeavors to try to build a predictive model, all still have drawbacks. These are some of the ML models have been published in recent years (not an exhaustive list):  
 
+* [Attia et al., NatComm 2025](https://doi.org/10.1038/s41467-025-62717-7);
 * [Sodaei et al., Scientific Reports 2025](https://doi.org/10.1038/s41598-025-11392-1);  
 * [Ulrich et al., JChemInf 2025](https://doi.org/10.1186/s13321-025-01000-9);  
 * [Conn et al., JCIM 2023](https://doi.org/10.1021/acs.jcim.2c01189);  
