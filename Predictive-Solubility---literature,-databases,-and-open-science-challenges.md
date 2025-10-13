@@ -1,4 +1,6 @@
 
+***
+
 ## Literature on Predicted vs Measured Solubility
 
 There are several papers in the literature outlining the challenges and issues with predictive solubility models. A [2024 paper by P Llompart et al. in Scientific Reports](https://doi.org/10.1038/s41597-024-03105-6) titled "**Will we ever be able to accurately predict solubility**" discusses this field and links to various challenges and datasets or databases that try to solve the problem of solubility prediction. There is also the [2023 review from C. Bergström and P Larsson](https://doi.org/10.1016/j.ijpharm.2018.01.044) nicely outlines approaches to computational prediction of solubility in water-based systems. In a 2023 blog post, [Pat Walters](https://practicalcheminformatics.blogspot.com/2023/06/getting-real-with-molecular-property.html?m=1) discusses the need for having appropriate data to train machine learning algorithms, and highlight that careful consideration needs to be placed on the development of the training dataset.  
@@ -13,6 +15,14 @@ Over the past few years, machine learning has been applied in many research ende
 * [Baybekov et al., MolInf 2023](https://doi.org/10.1002/minf.202300216);  
 * [Lee et al., ACS Omega 2022](https://doi.org/10.1021/acsomega.2c00697);  
 * [Boobier et al., NatComm 2020](https://doi.org/10.1038/s41467-020-19594-z).    
+
+
+## Solubility measurements  
+Solubility can be measured in a number of ways and there are several reviews and perspectives that outline the options and considerations to take into account. In 2019, C. Bergström and A. Avdeef published their paper [Perspectives in solubility measurement and interpretation](https://doi.org/10.5599/admet.686), that along with the 2018 paper from A Könczöl and G. Dragó titled [Brief overview of solubility methods: Recent trends in equilibrium solubility measurement and predictive models](https://doi.org/10.1016/j.ddtec.2018.06.001) are good starting points understanding the methods used when measuring solubility. 
+
+This table is published in the 2018 paper by [A Könczöl and G. Dragó](https://doi.org/10.1016/j.ddtec.2018.06.001) gives an overview:  
+<img width="946" height="662" alt="image" src="https://github.com/user-attachments/assets/daa2f0a2-2559-46d2-ac96-4863481dc514" />
+
 
 
 ## Solubility prediction challenges
