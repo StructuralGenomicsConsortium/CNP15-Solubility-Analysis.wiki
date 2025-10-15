@@ -1,5 +1,5 @@
 
-## Literature on Predicted vs Measured Solubility
+## Literature on Predicted Solubility
 
 There are several papers in the literature outlining the challenges and issues with predictive solubility models. A [2024 paper by P Llompart et al. in Scientific Reports](https://doi.org/10.1038/s41597-024-03105-6) titled "**Will we ever be able to accurately predict solubility**" discusses this field and links to various challenges and datasets or databases that try to solve the problem of solubility prediction. There is also the [2023 review from C. Bergström and P Larsson](https://doi.org/10.1016/j.ijpharm.2018.01.044) nicely outlines approaches to computational prediction of solubility in water-based systems. In a 2023 blog post, [Pat Walters](https://practicalcheminformatics.blogspot.com/2023/06/getting-real-with-molecular-property.html?m=1) discusses the need for having appropriate data to train machine learning algorithms, and highlight that careful consideration needs to be placed on the development of the training dataset.  
 
