@@ -42,5 +42,5 @@ In 2022, a new solubility challenge was [presented by Wang et al.](https://doi.o
 
 * **Wiki-pS<sub>0</sub> database**: contains 6355 log S<sub>0</sub> (log molar) entries, based on measured aqueous solubility values of 3014 different compounds collected from 1325 cited references ([as of April 2019](https://doi.org/10.5599/admet.766)).  
 
-* **OpenADMET**: [OpenADMET Consortium](https://openadmet.org/about/mission/) is a recent initiative that aims to support the development of the next generation ADMET modeling for therapeutic development of small molecules. 
+* **OpenADMET**: [OpenADMET Consortium](https://openadmet.org/about/mission/) is a recent initiative that aims to support the development of the next generation ADMET modeling for therapeutic development of small molecules.  
 
